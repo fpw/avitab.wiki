@@ -7,6 +7,9 @@ Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in th
 * Enter the mupdf repository and simply run `make`, it includes all of its dependencies and will build everything
 * Run `sudo make install` to install the libraries and headers to /usr/local
 
+## SDL2
+* The standalone version requires libsdl2 to build and run. You don't need it if you only want the plugin.
+
 ## CMake files
 I haven't added OS dependent tweaks to the CMake files yet, so you need to do some manual tweaking:
 * remove the `install` command in _avitab_/src/CMakeLists.txt
