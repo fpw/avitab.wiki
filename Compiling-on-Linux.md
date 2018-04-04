@@ -10,14 +10,6 @@ Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in th
 ## SDL2
 * The standalone version requires libsdl2 to build and run. You don't need it if you only want the plugin.
 
-## CMake files
-I haven't added OS dependent tweaks to the CMake files yet, so you need to do some manual tweaking:
-* remove the `install` command in _avitab_/src/CMakeLists.txt
-* in the same file, also remove the three lines containing "static" in the upper part of the file
-* in the same file, find the line with -lSDLmain and replace it with simply `${SDL2_LIBRARIES}`. Note that SDL is only required to build the standalone version, the plugin does not require SDL.
-* remove the next line about subsystem windows
-* in _avitab_/src/gui_toolkit/CMakeLists.txt, add `pthread` to the linked libraries
-
 # Compiling
 * Create a directory called _build_ inside _avitab_
 * Enter that directory and run `cmake ..`
