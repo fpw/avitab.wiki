@@ -1,4 +1,6 @@
 # Prerequisites
+For Windows, use MSYS2 with Mingw64 installed.
+
 Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in this guide. Clone recursively, i.e. passing `--recursive` to git.
 
 ## mupdf
