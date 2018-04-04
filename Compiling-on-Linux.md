@@ -4,7 +4,7 @@ Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in th
 ## mupdf
 * Clone the mupdf repository to an unrelated directory, I'll call it _mupdf_: `git clone --recursive git://git.ghostscript.com/mupdf.git`
 * Copy _avitab_/mupdf-config.h to _mupdf_/include/mupdf/fitz/config.h
-* Enter the mupdf repository and simply run `make`, it includes all of its dependencies and will build everything
+* Enter the _mupdf_ directory and simply run `make`, it includes all of its dependencies and will build everything
 * Run `sudo make install` to install the libraries and headers to /usr/local
 
 ## SDL2
