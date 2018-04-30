@@ -9,6 +9,9 @@ Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in th
 * Enter the _mupdf_ directory and compile with `XCFLAGS=-fPIC make`, it includes all of its dependencies and will build everything
 * Run `sudo make install` to install the libraries and headers to /usr/local
 
+## CURL
+* Both the plugin and the standalone version require libcurl to be installed. For Windows, you should configure the CURL compilation using the options described in lib/curl-config.
+
 ## SDL2
 * The standalone version requires libsdl2 to build and run. You don't need it if you only want the plugin.
 
