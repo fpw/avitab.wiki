@@ -6,16 +6,16 @@ AviTab depends on several rather uncommon libraries. These are included as git s
 
 Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in this guide. Clone recursively, i.e. passing `--recursive` to git.
 
-## mupdf
+### mupdf
 * Clone the mupdf repository to an unrelated directory, I'll call it _mupdf_: `git clone --recursive git://git.ghostscript.com/mupdf.git`
 * Copy _avitab_/mupdf-config.h to _mupdf_/include/mupdf/fitz/config.h
 * Enter the _mupdf_ directory and compile with `XCFLAGS=-fPIC make`, it includes all of its dependencies and will build everything
 * Run `sudo make install` to install the libraries and headers to /usr/local
 
-## CURL
+### CURL
 * Both the plugin and the standalone version require libcurl to be installed. For Windows, you should configure the CURL compilation using the options described in lib/curl-config.
 
-## SDL2
+### SDL2
 * The standalone version requires libsdl2 to build and run. You don't need it if you only want the plugin.
 
 # Compiling
