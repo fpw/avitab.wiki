@@ -1,6 +1,9 @@
 # Prerequisites
 For Windows, use MSYS2 with Mingw64 installed.
 
+## Dependencies
+AviTab depends on several rather uncommon libraries. These are included as git submodules in the lib directory. Another dependency is `libgeotiff` which can usually be installed via package managers.
+
 Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in this guide. Clone recursively, i.e. passing `--recursive` to git.
 
 ## mupdf
