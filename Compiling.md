@@ -9,6 +9,7 @@ Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in th
 ### mupdf
 * Clone the mupdf repository to an unrelated directory, I'll call it _mupdf_: `git clone --recursive git://git.ghostscript.com/mupdf.git`
 * Copy _avitab_/mupdf-config.h to _mupdf_/include/mupdf/fitz/config.h
+* Delete the `libjpeg` directory in the `thirdparty` directory since `libgeotiff` already includes `libjpeg` and mupdf uses its own version so the linker can't resolve the duplicate library
 * Enter the _mupdf_ directory and compile with `XCFLAGS=-fPIC make`, it includes all of its dependencies and will build everything
 * Run `sudo make install` to install the libraries and headers to /usr/local
 
