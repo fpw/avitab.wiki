@@ -1,6 +1,15 @@
 # Map App
 The map app can show maps in various formats and keep track of your plane location. You can also use it as a moving map where the plane is always shown in the center. Without doing any manual steps, the Map App supports OpenTopoMap and the internal X-Plane map.
 
+In order to make use of the other formats, you will have to download maps from somewhere.
+
+## Map sources
+# US
+The US provides official VFR maps in an excellent quality. You can download them from the FAA here:
+https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
+
+# Europe
+
 ## Supported Map Formats
 Sorted from best to worst.
 
