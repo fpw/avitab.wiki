@@ -5,7 +5,7 @@ In order to make use of the other formats, you will have to download maps from s
 
 ## Map sources
 ### US
-The US provides official VFR maps in an excellent quality. You can download them as GeoTIFF from the FAA here:
+The US provides official VFR and IFR maps in an excellent quality. You can download them as GeoTIFF from the FAA here:
 https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
 
 ### Europe
