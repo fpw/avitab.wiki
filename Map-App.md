@@ -56,4 +56,5 @@ Advantages:
 
 Disadvantages:
 * low resolution
-* very uncommon projection 
+* very uncommon projection
+* high disk I/O usage when using it while zoomed out far
