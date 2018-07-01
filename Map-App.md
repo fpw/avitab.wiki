@@ -24,7 +24,7 @@ Disadvantages:
 * zooming is somewhat slow
 
 ### Mercator
-A Mercator map has a grid with straight lines. If you have an image or a PDF or a Mercator map, you can import it into AviTab by telling it the coordinates of two arbitrary points.
+A Mercator map has a grid with straight lines. If you have an image or a PDF of a Mercator map, you can import it into AviTab by telling it the coordinates of two arbitrary points.
 
 Advantages:
 * RAM and CPU usage somewhere between EPSG-3857 and GeoTIFF depending on the format of the image
