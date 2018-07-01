@@ -1,7 +1,9 @@
 # Map App
-The map app can show maps in various formats and keep track of your plane location. You can also use it as a moving map where the plane is always shown in the center.
+The map app can show maps in various formats and keep track of your plane location. You can also use it as a moving map where the plane is always shown in the center. Without doing any manual steps, the Map App supports OpenTopoMap and the internal X-Plane map.
 
 ## Supported Map Formats
+Sorted from best to worst.
+
 ### EPSG-3857
 This is a modern map projection invented for use on the web. It is used internally by Google Maps, OpenStreetMaps etc. Maps in this format are usually distributed as ZIP files containing multiple numbered directories, each containing PNG files with a size of 256x256 pixels.
 
@@ -44,3 +46,14 @@ Advantages:
 Disadvantages:
 * manual calibration required
 * a line between two locations becomes an arc on the map
+
+### X-Plane Data
+This map uses data that comes with the X-Plane installation. It should only be used if you don't have an Internet connection and didn't download external map material.
+
+Advantages:
+* always works
+* almost no CPU or RAM resources required
+
+Disadvantages:
+* low resolution
+* very uncommon projection 
