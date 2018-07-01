@@ -6,6 +6,30 @@ This is an extension to the TIF format to include coordinates and projections in
 
 Advantages:
 * Supports the Lambert projection that is commonly used for US maps.
+* a line between two locations is always a straight line on the map
 
 Disadvantages:
 * needs a lot of RAM. Showing an US sectional map that is 85 MB in size requires about 1 GB of RAM.
+* zooming is somewhat slow
+
+### EPSG-3857
+This is a modern map projection invented for use on the web. It's a variation of the Mercator projection that puts the entire earth into a square map -- this has the advantage that zooming in just creates four new squares, resulting in very fast calculations. Maps in this format are usually distributed as ZIP files containing multiple numbered directories, each containing PNG files with a size of 256x256 pixels.
+
+Advantages:
+* requires almost no RAM or CPU resources
+* very fast zooming and panning
+
+Disadvantages:
+* a line between two locations becomes an arc on the map
+* does not support coordinates north of 85°N or south of -85°S
+
+### Mercator
+A Mercator map has a grid with straight lines. If you have an image or a PDF or a Mercator map, you can import it into AviTab by telling it the coordinates of two arbitrary points.
+
+Advantages:
+* RAM and CPU usage somewhere between EPSG-3857 and GeoTIFF depending on the format of the image
+* you can use any map, e.g. a scan of an official VFR map
+
+Disadvantages:
+* manual calibration required
+* a line between two locations becomes an arc on the map
