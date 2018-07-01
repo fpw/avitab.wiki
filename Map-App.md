@@ -2,7 +2,7 @@
 
 ## Supported Map Formats
 ### EPSG-3857
-This is a modern map projection invented for use on the web. It's a variation of the Mercator projection that puts the entire earth into a square map -- this has the advantage that zooming in just creates four new squares, resulting in very fast calculations. Maps in this format are usually distributed as ZIP files containing multiple numbered directories, each containing PNG files with a size of 256x256 pixels.
+This is a modern map projection invented for use on the web. It is used internally by Google Maps, OpenStreetMaps etc. Maps in this format are usually distributed as ZIP files containing multiple numbered directories, each containing PNG files with a size of 256x256 pixels.
 
 Advantages:
 * requires almost no RAM or CPU resources
