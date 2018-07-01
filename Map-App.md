@@ -17,7 +17,7 @@ This is an extension to the TIF format to include coordinates and projections in
 
 Advantages:
 * Supports the Lambert projection that is commonly used for US maps.
-* a line between two locations is always a straight line on the map
+* a line between two locations is always a straight line on the map (when using Lambert maps)
 
 Disadvantages:
 * needs a lot of RAM. Showing an US sectional map that is 85 MB in size requires about 1 GB of RAM.
