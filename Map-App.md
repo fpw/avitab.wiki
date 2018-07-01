@@ -7,11 +7,16 @@ In order to make use of the other formats, you will have to download maps from s
 ### US
 The US provides official VFR and IFR maps in an excellent quality. You can download them as GeoTIFF from the FAA here:
 https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/ (go to VFR Raster Charts or IFR Charts)
+After downloading a map, copy the TIF file from the archive into AviTab's MapTiles/GeoTIFFs folder.
 
 ### Europe
 Every country has different regulations regarding maps, but the OpenFlightMap project tries to integrate the maps of several countries. You can download maps for various countries on their website: https://openflightmaps.org/
 
 They offer their map in several different formats, EPSG-3857 is the recommended one.
+Their EPSG ZIP files contain multiple versions, I suggest using the merged\256@2x version.
+For example, the ZIP file for Switzerland contains the directory clip\merged\256@2x\latest directory.
+Copy that directory into the MapTiles\EPSG-3857 folder and name it "Switzerland" so that this folder contains the numbered directories. If you don't need zoomlevel 12, use the 256 directory to save disk space. 512 is not supported.
+
 
 ## Supported Map Formats
 Sorted from best to worst.
