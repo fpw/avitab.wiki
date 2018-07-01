@@ -1,4 +1,5 @@
 # Map App
+The map app can show maps in various formats and keep track of your plane location. You can also use it as a moving map where the plane is always shown in the center.
 
 ## Supported Map Formats
 ### EPSG-3857
@@ -11,6 +12,16 @@ Advantages:
 Disadvantages:
 * a line between two locations becomes an arc on the map
 * does not support coordinates north of 85°N or south of -85°S
+
+### OpenTopoMap
+This is an online variant of the EPSG-3857 format using map tiles from OpenTopoMap.org as source.
+
+Advantages:
+* see as EPSG-3857
+
+Disadvantages:
+* requires an Internet connection
+* not a flight map
 
 ###  GeoTIFF
 This is an extension to the TIF format to include coordinates and projections in an image of a map. A GeoTIFF file always includes an image of a map and enough information to calculate the location of a point in the real world on the image and vice-versa. Since the format is from the early 90s, it does not support modern projections like EPSG-3857.
