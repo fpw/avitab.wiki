@@ -10,6 +10,7 @@ https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
 
 ### Europe
 Every country has different regulations regarding maps, but the OpenFlightMap project tries to integrate the maps of several countries. You can download maps for various countries on their website: https://openflightmaps.org/
+
 They offer their map in several different formats, EPSG-3857 is the recommended one.
 
 ## Supported Map Formats
