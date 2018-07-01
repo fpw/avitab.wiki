@@ -42,7 +42,8 @@ Disadvantages:
 This is an online variant of the EPSG-3857 format using map tiles from OpenTopoMap.org as source.
 
 Advantages:
-* see as EPSG-3857
+* doesn't require user interaction to work
+* same as EPSG-3857
 
 Disadvantages:
 * requires an Internet connection
