@@ -4,11 +4,13 @@ The map app can show maps in various formats and keep track of your plane locati
 In order to make use of the other formats, you will have to download maps from somewhere.
 
 ## Map sources
-# US
-The US provides official VFR maps in an excellent quality. You can download them from the FAA here:
+### US
+The US provides official VFR maps in an excellent quality. You can download them as GeoTIFF from the FAA here:
 https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/vfr/
 
-# Europe
+### Europe
+Every country has different regulations regarding maps, but the OpenFlightMap project tries to integrate the maps of several countries. You can download maps for various countries on their website: https://openflightmaps.org/
+They offer their map in several different formats, EPSG-3857 is the recommended one.
 
 ## Supported Map Formats
 Sorted from best to worst.
