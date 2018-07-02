@@ -32,6 +32,9 @@ Disadvantages:
 * a line between two locations becomes an arc on the map
 * does not support coordinates north of 85°N or south of 85°S
 
+Example map
+![](https://github.com/fpw/avitab/blob/master/screenshots/epsg-maps.jpg)
+
 ###  GeoTIFF
 This is an extension to the TIF format to include coordinates and projections in an image of a map. A GeoTIFF file always includes an image of a map and enough information to calculate the location of a point in the real world on the image and vice-versa. Since the format is from the early 90s, it does not support modern projections like EPSG-3857. This means that the GeoTIFF files from OpenFlightMaps are basically useless in AviTab. However, the FAA files are fully supported since they use a classic Lambert projection.
 
@@ -42,6 +45,9 @@ Advantages:
 Disadvantages:
 * needs a lot of RAM. Showing an US sectional map that is 85 MB in size requires about 1 GB of RAM.
 * zooming is somewhat slow
+
+Example map
+![](https://github.com/fpw/avitab/blob/master/screenshots/geotiff-map.jpg)
 
 ### OpenTopoMap
 This is an online variant of the EPSG-3857 format using map tiles from OpenTopoMap.org as source.
@@ -54,6 +60,9 @@ Disadvantages:
 * requires an Internet connection
 * not a flight map
 
+Example map
+![](https://github.com/fpw/avitab/blob/master/screenshots/map.jpg)
+
 ### Mercator
 A Mercator map has a grid with straight lines. If you have an image or a PDF of a Mercator map, you can import it into AviTab by telling it the coordinates of two arbitrary points.
 
@@ -64,6 +73,9 @@ Advantages:
 Disadvantages:
 * manual calibration required
 * a line between two locations becomes an arc on the map
+
+Example map
+![](https://github.com/fpw/avitab/blob/master/screenshots/mercator-map.jpg)
 
 ### X-Plane Data
 This map uses data that comes with the X-Plane installation. It should only be used if you don't have an Internet connection and didn't download external map material.
@@ -76,3 +88,6 @@ Disadvantages:
 * low resolution
 * very uncommon projection
 * high disk I/O usage when using it while zoomed out far
+
+Example map
+![](https://github.com/fpw/avitab/blob/master/screenshots/xplane-map.jpg)
