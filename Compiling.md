@@ -16,8 +16,8 @@ Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in th
 ### CURL
 * Both the plugin and the standalone version require libcurl to be installed. For Windows, you should configure the CURL compilation using the options described in lib/curl-config.
 
-### SDL2
-* The standalone version requires libsdl2 to build and run. You don't need it if you only want the plugin.
+### GLFW
+* The standalone version requires glfw to build and run. You don't need it if you only want the plugin.
 
 # Compiling
 * Create a directory called _build_ inside _avitab_
