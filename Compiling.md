@@ -7,6 +7,7 @@ AviTab depends on several rather uncommon libraries. These are included as git s
 Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in this guide. Clone recursively, i.e. passing `--recursive` to git.
 
 ### mupdf
+* Note: The current version of AviTab is only compatible with mupdf 1.13
 * Clone the mupdf repository to an unrelated directory, I'll call it _mupdf_: `git clone --recursive git://git.ghostscript.com/mupdf.git`
 * Copy _avitab_/mupdf-config.h to _mupdf_/include/mupdf/fitz/config.h
 * Delete the `libjpeg` directory in the `thirdparty` directory since `libgeotiff` already includes `libjpeg` and mupdf uses its own version so the linker can't resolve the duplicate library
