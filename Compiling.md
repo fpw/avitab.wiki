@@ -7,10 +7,29 @@ AviTab depends on several rather uncommon libraries. These are included as git s
 Clone the AviTab repository to somewhere, I'll call the directory _avitab_ in this guide. Clone recursively, i.e. passing `--recursive` to git.
 
 ### mupdf
-* Note: The current version of AviTab is only compatible with mupdf 1.13
+* Note: The current version of AviTab is only compatible with mupdf 1.14
 * Clone the mupdf repository to an unrelated directory, I'll call it _mupdf_: `git clone --recursive git://git.ghostscript.com/mupdf.git`
 * Copy _avitab_/mupdf-config.h to _mupdf_/include/mupdf/fitz/config.h
-* Delete the `libjpeg` directory in the `thirdparty` directory since `libgeotiff` already includes `libjpeg` and mupdf uses its own version so the linker can't resolve the duplicate library
+* Add the following lines to mupdf's _Makethird_ file near the other libjpeg dependencies:
+
+```
+THIRD_SRC += thirdparty/libjpeg/jcapimin.c
+THIRD_SRC += thirdparty/libjpeg/jcapistd.c
+THIRD_SRC += thirdparty/libjpeg/jcmarker.c
+THIRD_SRC += thirdparty/libjpeg/jcparam.c
+THIRD_SRC += thirdparty/libjpeg/jctrans.c
+THIRD_SRC += thirdparty/libjpeg/jcinit.c
+THIRD_SRC += thirdparty/libjpeg/jcarith.c
+THIRD_SRC += thirdparty/libjpeg/jccoefct.c
+THIRD_SRC += thirdparty/libjpeg/jccolor.c
+THIRD_SRC += thirdparty/libjpeg/jcdctmgr.c
+THIRD_SRC += thirdparty/libjpeg/jchuff.c
+THIRD_SRC += thirdparty/libjpeg/jcmainct.c
+THIRD_SRC += thirdparty/libjpeg/jcmaster.c
+THIRD_SRC += thirdparty/libjpeg/jcprepct.c
+THIRD_SRC += thirdparty/libjpeg/jcsample.c
+```
+
 * Enter the _mupdf_ directory and compile with `XCFLAGS=-fPIC make`, it includes all of its dependencies and will build everything
 * Run `sudo make install` to install the libraries and headers to /usr/local
 
