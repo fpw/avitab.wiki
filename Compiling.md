@@ -39,6 +39,9 @@ THIRD_SRC += thirdparty/libjpeg/jcsample.c
 ### GLFW
 * The standalone version requires glfw to build and run. You don't need it if you only want the plugin.
 
+### Navigraph
+* The Navigraph integration is not supported if you compile AviTab yourself. The reason is that Navigraph has licensed the charts from Jeppesen and the license forbids using the charts outside of virtual environments. Since you could create your own client by using AviTab's code and thus violate Jeppesen's license, this is forbidden. Please do not try to reverse engineer it as this will get AviTab banned and then no one can use it anymore.
+
 # Compiling
 * Create a directory called _build_ inside _avitab_
 * Enter that directory and run `cmake ..`
