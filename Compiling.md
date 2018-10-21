@@ -13,10 +13,11 @@ I suggest to compile AviTab in the MSYS2 environment.
   * Install autoconf: `pacman -S msys/autoconf`
   * Install automake: `pacman -S msys/automake`
   * Install libtool: `pacman -S msys/libtool`
+  * Install glfw: `pacman -S mingw64/mingw-w64-x86_64-glfw`
 * The actual compilation should be done in the "MSYS2 MinGW64" shell
 
 ## All Platforms
-The standalone version requires `glfw` to build and run. You don't need it if you only want the plugin. It can be installed using common package managers, e.g. `pacman` on MSYS, `apt-get` on Debian and `brew` on OS X. Make sure the commands mentioned for the Windows version above are available on your platform, e.g. `cmake`, `make`, `patch` and so on.
+The standalone version requires `glfw` to build and run. You don't need it if you only want the plugin. It can be installed using common package managers, e.g.`apt-get` on Debian and `brew` on OS X. Make sure the packages mentioned for the Windows version above are available on your platform, e.g. `cmake`, `make`, `patch` and so on.
 
 # Building AviTab
 ## Cloning the AviTab Repository
@@ -27,13 +28,14 @@ Since AviTab contains its external dependencies as git submodules, you need to c
 ## Building the Dependencies
 * Enter the `avitab/lib` directory
 * Run `./build.sh`, this script works on all supported platforms
+* Run it again to see if anything failed, it should basically do nothing on the second run
 
-# Compiling
+# Compiling AviTab
 * Create a directory called `build` inside the AviTab directory
 * Enter that directory and run `cmake -G 'Unix Makefiles' ..`
-* Now you should be able to compile by running `make AviTab-standalone`
-* Copy the icons and chart directories from `avitab/res` to `avitab_/build`
-* On success, you should be able to run the executable, located in `avitab/build/`
+* Now you should be able to compile by running `make AviTab-standalone` or `make avitab_plugin`
+* To run the standalone version, copy the contents of the res folder from `avitab/res` to `avitab/build`
+* On success, you should be able to run the AviTab executable located in `avitab/build/`
 
 ### Notes on the Navigraph Integration
 * The Navigraph integration is not supported if you compile AviTab yourself. The reason is that Navigraph has licensed the charts from Jeppesen and the license forbids using the charts outside of virtual environments. Since you could create your own client by using AviTab's code and thus violate Jeppesen's license, this is forbidden. Please do not try to reverse engineer it as this will get AviTab banned and then no one can use it anymore.
