@@ -26,9 +26,10 @@ Since AviTab contains its external dependencies as git submodules, you need to c
 `git clone --recurse-submodules https://github.com/fpw/avitab`
 
 ## Building the Dependencies
-* Enter the `avitab/lib` directory
-* Run `./build.sh`, this script works on all supported platforms
+* Enter the `avitab` directory
+* Run `./build_dependencies.sh`, this script works on all supported platforms
 * Run it again to see if anything failed, it should basically do nothing on the second run
+* If it failed, you should run `./clean_dependencies.sh` before trying again 
 
 # Compiling AviTab
 * Create a directory called `build` inside the AviTab directory
