@@ -1,6 +1,8 @@
 # Prerequisites
 AviTab contains its external dependencies as git submodules, all you need is a C++ compiler in a POSIX environment. Some external depdendencies rely on the legacy autotools so these need to be installed as well.
 
+I personally use [Jetbrains CLion](https://www.jetbrains.com/?from=AviTab) as my primary IDE to develop AviTab, they kindly sponsored a free license for AviTab's development.
+
 ## Windows
 I suggest to compile AviTab in the MSYS2 environment.
 * Get and install MSYS2 for x86_64 from here: https://www.msys2.org/
