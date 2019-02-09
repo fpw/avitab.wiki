@@ -13,9 +13,9 @@ After downloading a map, copy the TIF file from the archive into AviTab's MapTil
 Every country has different regulations regarding maps, but the OpenFlightMap project tries to integrate the maps of several countries. You can download maps for various countries on their website: https://openflightmaps.org/
 
 They offer their map in several different formats, EPSG-3857 is the recommended one.
-Their EPSG ZIP files contain multiple versions, I suggest using the merged\256@2x version.
-For example, the ZIP file for Switzerland contains the directory clip\merged\256@2x\latest directory.
-Copy that directory into the MapTiles\EPSG-3857 folder and name it "Switzerland" so that this folder contains the numbered directories. If you don't need zoomlevel 12, use the 256 directory to save disk space. 512 is not supported.
+Their EPSG ZIP files contain multiple versions, I suggest using the `merged\256@2` version.
+For example, the ZIP file for Switzerland contains the directory `clip\merged\256@2x\latest`.
+Copy that directory into the `MapTiles\EPSG-3857` folder and name it "Switzerland" so that this folder contains the numbered directories. If you don't need zoomlevel 12, use the 256 directory to save disk space. 512 is not supported.
 
 
 ## Supported Map Formats
