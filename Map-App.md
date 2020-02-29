@@ -64,7 +64,7 @@ Example map
 ![](https://github.com/fpw/avitab/blob/master/screenshots/map.jpg)
 
 ### Mercator
-A Mercator map has a grid with straight lines. If you have an image or a PDF of a Mercator map, you can import it into AviTab by telling it the coordinates of two arbitrary points.
+A Mercator map has a grid with straight lines. If you have an image or a PDF of a Mercator map, you can import it into AviTab by telling it the coordinates of two arbitrary points. For hints about calibrating the map, see [[Calibrating Mercator Maps]].
 
 Advantages:
 * RAM and CPU usage somewhere between EPSG-3857 and GeoTIFF depending on the format of the image
