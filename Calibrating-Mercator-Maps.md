@@ -45,6 +45,22 @@ Similar to DMS, but there is no seconds field. The minutes field must be less th
 
 55 00, -005 00
 
+##### ID
+An airport ID or nav ID can also be entered into the coordinates field. If matched, the coordinates field is re-populated by the associated lat/long. This lat/long then needs to be submitted by clicking the tracking icon.
+
+For airports, this must be the unique 4 letter ICAO code : e.g.
+
+EDHL
+
+KORD
+
+Navaids may not be unique, so navaids and waypoints must be entered as "ICAO-region,id", with no space : e.g.
+
+EG,TLA
+
+K5,BENKY
+
+
 ## Little Navmap calibration
 Those nice guys over at Little Navmap have added the ability to export a section of a map along with the required .json metadata file used by Avitab. In Little Navmap, enable required overlays such as airport diagrams, navaids and airspaces to get the view required. Then use File -> Save Map As Image for Avitab ... to get a PNG and the .json metadata file.
 
